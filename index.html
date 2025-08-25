@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Topserve Baking - Suggestion Box</title>
+  <link rel="icon" href="top.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+</head>
+<body>
+  <div class="overlay">
+    <header>
+      <img src="top.png" alt="Topserve Logo" class="Logo">
+      <h1>Topserve Baking - Suggestion Box</h1>
+    </header>
+
+    <h2>Suggest Ideas, Compliments & Complaints</h2>
+
+    <div class="container">
+      
+      <form id="submit-form">
+        <label>
+          Name (Optional)
+          <input type="text" id="name" placeholder="Leave blank to stay anonymous">
+        </label>
+
+        <label>
+          Type:
+          <select id="type">
+            <option value="suggestion">Suggestion/Idea</option>
+            <option value="complaint">Complaint</option> 
+            <option value="compliment">Compliment</option> 
+          </select>
+        </label>
+
+        <label>
+          Your message:
+          <textarea id="message" placeholder="Write your message..." required></textarea>
+        </label>
+
+        
+        <button type="submit">Submit</button>
+      </form>
+
+      <hr>
+      <h3>All Posts</h3>
+      <div id="posts-container"></div>
+    </div>
+  </div>
+
+  
+  <script src="script.js"></script>
+</body>
+</html>
